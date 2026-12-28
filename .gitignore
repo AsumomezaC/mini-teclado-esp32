@@ -1,0 +1,25 @@
+# Nota personal de Obsidian (enlaza a apuntes que no se publican)
+/Mini teclado ESP32.md
+.obsidian/
+.trash/
+
+# Credenciales y claves
+.env
+.env.*
+secrets.*
+credentials.*
+credenciales.*
+*.asc
+*.pem
+*.key
+
+# Configuración local de herramientas
+.claude/
+.vscode/
+
+# Sistema y temporales
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.bak
