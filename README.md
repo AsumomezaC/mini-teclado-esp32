@@ -2,14 +2,14 @@
 
 Mini teclado de atajos (macropad) con ESP32-S3, 9 teclas y una perilla, para una laptop con Windows. Primero funcionará como teclado USB; más adelante también debería controlar domótica por Wi-Fi.
 
-> **Estado: planeación.** Se están definiendo los requisitos de hardware. Aún no se ha comprado, impreso ni programado nada.
+> **Estado: planeación.** Ya se compró la electrónica principal; faltan los switches y la impresión 3D. Aún no se ha armado, impreso ni programado nada.
 
 ## Resumen
 
 | Aspecto | Definición | Estado |
 |---|---|---|
 | Microcontrolador | ESP32-S3 | Decidido |
-| Placa exacta | Waveshare ESP32-S3-Zero | Por confirmar |
+| Placa exacta | Waveshare ESP32-S3-Zero | Decidido; comprada |
 | Conexión y alimentación | USB, sin batería | Decidido |
 | Controles | 9 teclas y una perilla con botón | Decidido |
 | Teclas (keycaps) y carcasa | Impresas en 3D | Decidido |
@@ -18,7 +18,7 @@ Mini teclado de atajos (macropad) con ESP32-S3, 9 teclas y una perilla, para una
 | Software | Sin definir | Pendiente |
 | Domótica | Etapa futura, por Wi-Fi | Pendiente |
 
-Costo estimado: **$600 a $800 MXN**, sin impresión 3D ni herramientas. Varios precios no están confirmados; ver [materiales](docs/materiales.md).
+Gastado hasta ahora: **$466.74 MXN**, con envío. Estimación inicial del total: **$600 a $800 MXN**, sin impresión 3D ni herramientas; ver [materiales](docs/materiales.md).
 
 ## Documentación
 

@@ -2,13 +2,13 @@
 
 [← Volver al README](../README.md)
 
-> **Aún no se ha comprado nada.** Precios en MXN consultados el 27 de diciembre de 2026; pueden cambiar. Los de Amazon y Mercado Libre no se vieron en la publicación.
+> La electrónica principal ya se compró; ver [Compras reales](#compras-reales). La estimación se conserva como referencia, con precios en MXN consultados el 27 de diciembre de 2026. Los de Amazon y Mercado Libre no se vieron en la publicación.
 
-## Estimación
+## Estimación inicial
 
 | Pieza | Cantidad | Dónde | Precio | Confianza |
 |---|---|---|---|---|
-| Waveshare ESP32-S3-Zero (por confirmar) | 1 | [UNIT](https://uelectronics.com/producto/esp32-s3-zero-tarjeta-de-desarrollo/) | $229 | Visto en la tienda |
+| Waveshare ESP32-S3-Zero | 1 | [UNIT](https://uelectronics.com/producto/esp32-s3-zero-tarjeta-de-desarrollo/) | $229 | Visto en la tienda |
 | Encoder KY-040 | 1 | [UNIT](https://uelectronics.com/producto/encoder-rotativo-ky-040/) | $23 | Visto en la tienda |
 | Diodo 1N4148 | 9 (comprar 10) | [UNIT](https://uelectronics.com/?s=1N4148&post_type=product) | $10 | Visto en la tienda |
 | Switches tipo MX (modelo por confirmar) | 9 (paquete de 24) | [Amazon](https://www.amazon.com.mx/YMDK-Gateron-SMD-Interruptores-Transparente/dp/B07K82MH4L) | ~$164 | Resultado de búsqueda, sin verificar |
@@ -20,16 +20,31 @@
 
 ## Compras reales
 
-Por llenar conforme se compre cada pieza.
+Precios pagados, en MXN. Corresponden a la fecha de cada compra y pueden haber cambiado desde entonces.
 
-| Pieza | Modelo exacto | Cantidad | Tienda | Precio | Fecha |
-|---|---|---|---|---|---|
-| Placa | Pendiente | | | | |
-| Encoder | Pendiente | | | | |
-| Diodos | Pendiente | | | | |
-| Switches | Pendiente | | | | |
-| Cables y tornillos | Pendiente | | | | |
-| Impresión 3D | Pendiente | | | | |
+### Comprado
+
+Primera compra: 28 de diciembre de 2026, en UNIT Electronics.
+
+| Pieza | Modelo | Cantidad | Subtotal |
+|---|---|---|---|
+| Placa | Waveshare ESP32-S3-Zero, sin pines soldados | 1 | $229.00 |
+| Encoder | KY-040 | 1 | $23.00 |
+| Diodos | 1N4148, 300 mA, 100 V | 10 | $10.00 |
+| Tira de pines | Header macho de 40 pines, 2.54 mm, negro | 1 | $3.00 |
+| Cables Dupont macho-macho | 20 cm | 1 juego | $23.00 |
+| Cables Dupont macho-hembra | 20 cm | 1 juego | $21.00 |
+| Cable USB tipo C | 6 A | 1 | $35.00 |
+| Envío | | | $122.74 |
+| **Total** | | | **$466.74** |
+
+### Por comprar
+
+| Pieza | Estado |
+|---|---|
+| Switches tipo MX | Modelo por confirmar |
+| 4 tornillos de 8 mm | Pendiente |
+| Carcasa, perilla y 9 teclas impresas | Por cotizar |
 
 ## Otras opciones de compra
 
@@ -41,8 +56,8 @@ Por llenar conforme se compre cada pieza.
 
 ## Compra en dos partes
 
-1. Placa, perilla y diodos: ~$262 más envío. Permite hacer pruebas antes de gastar en lo demás.
-2. Switches e impresión 3D.
+1. Placa, perilla y diodos, para hacer pruebas antes de gastar en lo demás. **Hecha** el 28 de diciembre de 2026.
+2. Switches e impresión 3D. **Pendiente.**
 
 ## Consumo eléctrico
 

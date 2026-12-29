@@ -7,6 +7,7 @@
 | Decisión | Razón |
 |---|---|
 | Microcontrolador **ESP32-S3** | Tiene USB nativo (puede funcionar como teclado), Wi-Fi y Bluetooth LE, así que permite agregar domótica sin cambiar de placa |
+| Placa **Waveshare ESP32-S3-Zero** (4 MB de flash, 2 MB de PSRAM, USB-C, 23.5 × 18 mm) | Hay una carcasa gratuita diseñada para ella |
 | Conexión y alimentación **por USB**, sin batería | El Wi-Fi gastaría rápido una batería, que además agrega costo, circuito de carga y cuidados |
 | **9 teclas y una perilla** (encoder rotatorio con botón) | La perilla cuesta poco y el diseño base propuesto ya trae su espacio |
 | **Teclas (keycaps) DSA impresas en 3D** | Ahorra unos $285 MXN y permite poner un ícono por atajo |
@@ -17,10 +18,8 @@
 
 | Propuesta | Razón |
 |---|---|
-| Placa **Waveshare ESP32-S3-Zero** (4 MB de flash, 2 MB de PSRAM, USB-C, 23.5 × 18 mm) | Hay una carcasa gratuita diseñada para ella |
 | Diseño base **Micropad** | Tiene 3 × 3 teclas y una perilla, con archivos 3D y código disponibles |
 | **Paquete de 24 switches Gateron** en Amazon | Opción encontrada hasta ahora |
-| **UNIT Electronics** para placa, perilla y diodos | Tiene las tres piezas |
 
 El software no se ha decidido. Las ideas recibidas están en [código](../código/README.md).
 
